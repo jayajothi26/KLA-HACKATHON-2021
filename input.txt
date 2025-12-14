@@ -1,0 +1,7 @@
+Diameter=200
+DieSize=10,10
+DieShift=0,0
+Reference=10,10
+DiesPerReticle=2,2
+ReticleStreet=5,5
+DieStreet=2,2
